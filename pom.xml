@@ -28,12 +28,12 @@
     <maven.compiler.target>1.8</maven.compiler.target>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <workflow-job.verion>1295.v395eb_7400005</workflow-job.verion>
-    <groovy.version>2.4.12</groovy.version>
+    <groovy.version>2.4.21</groovy.version>
     <groovy-json.version>2.4.3</groovy-json.version>
     <kubernetes-client.version>4.0.4</kubernetes-client.version>
-    <junit.version>4.12</junit.version>
+    <junit.version>4.13.1</junit.version>
     <jenkins-pipeline-unit.version>1.1</jenkins-pipeline-unit.version>
-    <jenkins-core.version>2.492.3</jenkins-core.version>
+    <jenkins-core.version>2.568</jenkins-core.version>
     <groovy-cps.version>1.11</groovy-cps.version>
     <javax.servlet-api.version>3.0.1</javax.servlet-api.version>
     <mockwebserver.version>0.1.0</mockwebserver.version>
